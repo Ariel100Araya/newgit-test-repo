@@ -7,12 +7,15 @@
 
 [testing links](#testinglinks)
 
+<tableofcontents>
 
 <section title="How to use">
 
 # this is section two
 
 <search mode="pageonly" placeholder="Search this page">
+
+<tableofcontents mode="subsections">
 
 ## something completely different
 
@@ -29,3 +32,31 @@ Some of the most popular Christmas songs include “All I Want for Christmas Is 
 <section title="Why like this?" id="testinglinks">
 
 # lol didn't really get that very far
+
+This is just normal text that I added through the rich text editor
+
+```
+this is a code snippet! it's just markdown by the end of the day!
+```
+
+spacing here is a bit tight as well
+
+## More changes that would be nice
+
+below every block (like this text, or the table of contents) should be an add button to add a text block, table of contents, code snippet, or search
+
+<search mode="pageonly" />
+
+<tableofcontents mode="subsections" />
+
+# More text here!
+
+![Pasted 2026 12 24 at 6.40.20 PM](.newgitdocs/pasted-2026-12-24-at-6-40-20-pm-2.png)
+
+## And more subsections much joy!
+
+everything seems to work great here, there is still more work to be done though! Like dragging and dropping images (which my idea is that it would save a medium quality image to a special .newgitdocs folder)
+
+# Huge documentation update!
+
+Images have been added! Drag and drop your favorite!
