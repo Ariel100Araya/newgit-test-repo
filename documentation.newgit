@@ -1,3 +1,31 @@
+<section title="Hello">
 # This is documentation for Newgit's Test Repo
 
+<search placeholder="Search pages">
+
 ## Here you will see different instructions like Readme.md, although this one is made to branch out and search (at least I hope :P)
+
+[testing links](#testinglinks)
+
+
+<section title="How to use">
+
+# this is section two
+
+<search mode="pageonly" placeholder="Search this page">
+
+## something completely different
+
+simply having a wonderful christmastime
+
+## More Christmas Songs
+
+Some of the most popular Christmas songs include “All I Want for Christmas Is You” by Mariah Carey, “White Christmas” by Bing Crosby, “Rockin’ Around the Christmas Tree” by Brenda Lee, “Last Christmas” by Wham!, and “Jingle Bell Rock” by Bobby Helms. Other widely recognized classics are “The Christmas Song” by Nat King Cole, “It’s the Most Wonderful Time of the Year” by Andy Williams, and “Feliz Navidad” by José Feliciano. Traditional carols like “Silent Night” and “Jingle Bells” are also holiday staples.
+
+Some of the most popular Christmas songs include “All I Want for Christmas Is You” by Mariah Carey, “White Christmas” by Bing Crosby, “Rockin’ Around the Christmas Tree” by Brenda Lee, “Last Christmas” by Wham!, and “Jingle Bell Rock” by Bobby Helms. Other widely recognized classics are “The Christmas Song” by Nat King Cole, “It’s the Most Wonderful Time of the Year” by Andy Williams, and “Feliz Navidad” by José Feliciano. Traditional carols like “Silent Night” and “Jingle Bells” are also holiday staples.
+
+Some of the most popular Christmas songs include “All I Want for Christmas Is You” by Mariah Carey, “White Christmas” by Bing Crosby, “Rockin’ Around the Christmas Tree” by Brenda Lee, “Last Christmas” by Wham!, and “Jingle Bell Rock” by Bobby Helms. Other widely recognized classics are “The Christmas Song” by Nat King Cole, “It’s the Most Wonderful Time of the Year” by Andy Williams, and “Feliz Navidad” by José Feliciano. Traditional carols like “Silent Night” and “Jingle Bells” are also holiday staples.
+
+<section title="Why like this?" id="testinglinks">
+
+# lol didn't really get that very far
