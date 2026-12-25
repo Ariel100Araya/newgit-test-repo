@@ -51,8 +51,6 @@ below every block (like this text, or the table of contents) should be an add bu
 
 # More text here!
 
-![Pasted 2026 12 24 at 6.40.20 PM](.newgitdocs/pasted-2026-12-24-at-6-40-20-pm-2.png)
-
 ## And more subsections much joy!
 
 everything seems to work great here, there is still more work to be done though! Like dragging and dropping images (which my idea is that it would save a medium quality image to a special .newgitdocs folder)
@@ -62,7 +60,3 @@ everything seems to work great here, there is still more work to be done though!
 Images have been added! Drag and drop your favorite!
 
 now to see if this actually works
-
-![Pasted 2026 12 24 at 6.40.20 PM](.newgitdocs/pasted-2026-12-24-at-6-40-20-pm-3.png)
-
-![Pasted 2026 12 24 at 6.40.20 PM](.newgitdocs/pasted-2026-12-24-at-6-40-20-pm-4.png)
